@@ -8,8 +8,32 @@ export function GalleryPreview({ projects }: { projects: Project[] }) {
  return <><div className="project-grid" id="project-grid">{projects.map((project) => <article className="project-card" key={project.slug}><button className="project-image" onClick={() => setSelected(project)} aria-label={`View illustrative image: ${project.title}`}><img src={project.image} alt="" loading="lazy" /><span><Maximize2 size={18} /></span></button><div className="project-caption"><div><span>{project.category} · ILLUSTRATIVE SAMPLE</span><h3>{project.title}</h3></div><button onClick={() => setSelected(project)} aria-label={`View ${project.title}`}><ArrowRight size={20} /></button></div></article>)}</div>{selected && <div className="modal" role="dialog" aria-modal="true" aria-label={selected.title} onClick={() => setSelected(null)}><button className="modal-close" onClick={() => setSelected(null)} aria-label="Close image"><X /></button><div className="modal-inner" onClick={e => e.stopPropagation()}><img src={selected.image} alt={`Illustrative sample: ${selected.title}`} /><p>{selected.title} — illustrative sample, not a completed Nest Structures project.</p></div></div>}</>
 }
 export function PlanPreview() {
- const [open, setOpen] = useState(false)
- return <><div className="plan-card"><div className="plan-image"><img src="/sample-plan.png" alt="Illustrative conceptual floor plan, not a construction drawing" /></div><div className="plan-copy"><span className="service-number">ILLUSTRATIVE PREVIEW</span><h3>A space to make your own.</h3><p>Actual Nest Structures plans, dimensions and specifications will be shared when available.</p><button className="outline-button" onClick={() => setOpen(true)}>View larger preview <ArrowRight size={16}/></button></div></div>{open && <div className="modal" role="dialog" aria-modal="true" aria-label="Illustrative floor plan preview" onClick={() => setOpen(false)}><button className="modal-close" onClick={() => setOpen(false)} aria-label="Close preview"><X /></button><div className="modal-inner" onClick={e => e.stopPropagation()}><img src="/sample-plan.png" alt="Illustrative conceptual floor plan" /><p>Illustrative only. Not an actual Nest Structures floor plan.</p></div></div>}</>
+ const [selected, setSelected] = useState<string | null>(null)
+ const plans = [
+  'WhatsApp Image 2026-12-07 at 10.58.53 AM.jpeg',
+  'WhatsApp Image 2026-12-07 at 10.58.58 AM (1).jpeg',
+  'WhatsApp Image 2026-12-07 at 10.58.58 AM.jpeg',
+  'WhatsApp Image 2026-12-07 at 10.59.18 AM.jpeg',
+  'WhatsApp Image 2026-12-07 at 10.59.21 AM.jpeg',
+ ]
+ return <>
+  <div className="floor-plan-grid">
+   {plans.map((file, index) => {
+    const src = `/floor plans/${encodeURIComponent(file)}`
+    return <article className="floor-plan-card" key={file}>
+     <button className="floor-plan-image" onClick={() => setSelected(src)} aria-label={`View floor plan ${index + 1}`}>
+      <img src={src} alt={`Nest Structures floor plan ${index + 1}`} loading="lazy" />
+      <span><Maximize2 size={18} /></span>
+     </button>
+     <div className="floor-plan-caption"><span>FLOOR PLAN {String(index + 1).padStart(2, '0')}</span><button onClick={() => setSelected(src)} aria-label={`View floor plan ${index + 1}`}><ArrowRight size={18} /></button></div>
+    </article>
+   })}
+  </div>
+  {selected && <div className="modal" role="dialog" aria-modal="true" aria-label="Floor plan preview" onClick={() => setSelected(null)}>
+   <button className="modal-close" onClick={() => setSelected(null)} aria-label="Close floor plan"><X /></button>
+   <div className="modal-inner" onClick={e => e.stopPropagation()}><img src={selected} alt="Full-size Nest Structures floor plan" /><p>Floor plan preview. Dimensions and specifications should be confirmed with Nest Structures.</p></div>
+  </div>}
+ </>
 }
 export function QuoteForm() {
  const [ready, setReady] = useState(false)

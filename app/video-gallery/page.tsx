@@ -32,6 +32,7 @@ export default function VideoGalleryPage() {
         <a href="/">Nest Structures</a>
         <a href="tel:+27719012337">Call 071 901 2337</a>
         <a href="mailto:nestywendys01@gmail.com">nestywendys01@gmail.com</a>
+        <span>Built &amp; developed by TK Mbax <a href="tel:+263714913385">+263 714 913 385</a></span>
       </div>
     </footer>
     <a className="whatsapp-float" href="https://wa.me/27842785134" aria-label="Chat with us on WhatsApp"><img className="whatsapp-brand-icon" src="/WhatsApp.svg.webp" alt="" /></a>
