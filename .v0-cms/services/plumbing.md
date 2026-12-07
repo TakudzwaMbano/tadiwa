@@ -1,6 +1,6 @@
 ---
 title: Plumbing
 description: Considered plumbing solutions for spaces that work beautifully.
-image: https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=80
+image: /PLUMBING/WhatsApp%20Image%202026-12-06%20at%209.30.35%20PM.jpeg
 order: 4
 ---

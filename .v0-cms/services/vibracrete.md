@@ -1,6 +1,6 @@
 ---
 title: Vibracrete
 description: Strong, dependable boundary solutions for your property.
-image: https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=80
+image: /VIBRACRETE/WhatsApp%20Image%202026-12-06%20at%209.48.14%20PM.jpeg
 order: 3
 ---
