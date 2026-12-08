@@ -4,10 +4,14 @@ import { Header } from '@/components/header'
 import { GalleryPreview, PlanPreview, QuoteForm } from '@/components/interactive'
 
 const values = [
-  { icon: Hammer, title: 'Quality craftsmanship', text: 'Thoughtful details and care at every stage of the build.' },
-  { icon: ShieldCheck, title: 'Durable structures', text: 'Practical spaces made with longevity in mind.' },
-  { icon: Check, title: 'Reliable service', text: 'A straightforward approach from first conversation to finish.' },
-  { icon: HeartHandshake, title: 'Built around you', text: 'Solutions shaped around your space, needs and vision.' },
+  { icon: Hammer, title: 'We are experts', text: 'We have many years of experience building timber-framed structures. Our builders, carpenters, plumbers and electricians deliver quality Wendy houses that are strong, long lasting and compliant with local building requirements.' },
+  { icon: ShieldCheck, title: 'We are professionals', text: 'We employ committed, qualified and experienced professionals. They bring skill, care and peace of mind to every project, with value for money and the job done right the first time.' },
+  { icon: Check, title: 'Reliable & respectful', text: 'Every project is completed on time and on budget. We respect your property, communicate clearly and take care to keep disruption to a minimum.' },
+  { icon: HeartHandshake, title: 'Experience', text: 'Our full-time, qualified team knows what they are doing. We put that experience to maximum use on every Wendy house we build, producing practical spaces that look great and perform for years.' },
+  { icon: Compass, title: 'Professionalism', text: 'Job done, minimum fuss and maximum results. We do not cut corners or leave problems hidden. Professional people give professional results, saving you money in the long run.' },
+  { icon: ShieldCheck, title: 'Integrity', text: 'Our track record is built on good work, clear agreements and above-standard results. We do what we say, when we say it will be done, and respect your property throughout the project.' },
+  { icon: HeartHandshake, title: 'Your peace of mind', text: 'You should feel confident choosing Nest Structures for your next project. That is why all work we do is guaranteed.' },
+  { icon: ShieldCheck, title: 'SABS compliant', text: 'We are professional builders who use professional tradespeople. Safety comes first, and all materials and work comply with relevant SABS guidelines.' },
 ]
 
 export default async function Page() {

@@ -10,20 +10,20 @@ const serviceGuidance: Record<string, { intro: string; details: string[] }> = {
     details: ['Approximate size and preferred layout', 'Intended use for the space', 'Site location and any access considerations'],
   },
   'wendy-houses': {
-    intro: 'Share what you need from your Wendy house, where it will be placed, and the space available. We can use those details to start the conversation.',
-    details: ['Approximate dimensions and layout', 'How you plan to use the structure', 'Placement and access at your property'],
+    intro: 'Traditional Wendy houses are clad with overlapping pine boards. They are a proven, practical and cost-effective choice, with a long-standing construction method that is easy to maintain and environmentally friendly.',
+    details: ['Foundations: permanent concrete slabs, wooden poles or simple wooden pallet bases', 'Plumbing: qualified plumbing work completed to South African standards', 'Electrical: certified wiring, fittings and stand-alone distribution boards', 'Decorating: skimming, cornices, flooring, painting and tiling to finish the space'],
   },
   vibracrete: {
     intro: 'Every boundary project starts with understanding the property and the area to be enclosed. Include the site details that will help describe your requirements.',
     details: ['Approximate boundary length', 'Preferred height and any gates', 'Site access and location'],
   },
   plumbing: {
-    intro: 'Describe the plumbing work you have in mind, where it is needed, and whether it is part of a new project or an existing space.',
-    details: ['The rooms or areas involved', 'The work or fixtures you have in mind', 'Any relevant details about the existing setup'],
+    intro: 'Professional work done by qualified and certified plumbers. From a simple tap to a complete installation on a new home, plumbing and sanitation are connected to the municipal infrastructure.',
+    details: ['Sinks, showers, geysers and toilets', 'New installations and repairs to existing plumbing', 'Work completed to SABS and local building compliance requirements'],
   },
   'electrical-services': {
-    intro: 'Let us know which areas and electrical requirements you would like to discuss, along with a little context about the property.',
-    details: ['The rooms or areas involved', 'The work you are planning', 'Whether the space is new or existing'],
+    intro: 'Electricity is dangerous, so qualified and certified professional electricians give you peace of mind. All work is completed to SABS standards and local building regulations.',
+    details: ['Interior and exterior lights', 'Plug sockets and distribution boards', 'Certified wiring for new and existing properties'],
   },
   flooring: {
     intro: 'The room, the intended use, and the finish you prefer are useful starting points when discussing flooring for your space.',
@@ -58,6 +58,9 @@ const flatNutecGalleryImages = [
   'WhatsApp Image 2026-12-06 at 9.10.10 PM.jpeg',
   'WhatsApp Image 2026-12-06 at 9.10.13 PM.jpeg',
   'WhatsApp Image 2026-12-06 at 9.10.15 PM.jpeg',
+  'new1.jpeg',
+  'new2.jpeg',
+  'new3.jpeg',
 ]
 
 const wendyGalleryImages = [
@@ -80,6 +83,13 @@ const plumbingGalleryImages = [
   'WhatsApp Image 2026-12-06 at 9.30.30 PM (1).jpeg',
   'WhatsApp Image 2026-12-06 at 9.30.31 PM.jpeg',
   'WhatsApp Image 2026-12-06 at 9.30.36 PM.jpeg',
+]
+
+const vibracreteGalleryImages = [
+  'WhatsApp Image 2026-12-06 at 9.48.14 PM.jpeg',
+  'WhatsApp Image 2026-12-07 at 9.48.49 PM (1).jpeg',
+  'WhatsApp Image 2026-12-07 at 9.48.49 PM.jpeg',
+  'WhatsApp Image 2026-12-07 at 9.48.50 PM.jpeg',
 ]
 
 async function getServices() {
@@ -141,6 +151,20 @@ export default async function ServicePage({ params }: ServicePageProps) {
           </div>
         </div>
       </section>
+      <section className="service-assurance section">
+        <div className="wrap service-assurance-grid">
+          <article>
+            <div className="eyebrow"><span /> YOUR CONFIDENCE</div>
+            <h2>Your peace of <em>mind.</em></h2>
+            <p>You should feel confident choosing Nest Structures for your next project. That is why all the work we do is guaranteed.</p>
+          </article>
+          <article>
+            <div className="eyebrow"><span /> PROFESSIONAL STANDARDS</div>
+            <h2>All work is <em>SABS compliant.</em></h2>
+            <p>We employ professional people who do professional work. Safety is not negotiable, and all materials and workmanship comply with the relevant SABS guidelines and local requirements.</p>
+          </article>
+        </div>
+      </section>
       {service.slug === 'nutec-houses' && <section className="flat-nutec-gallery section">
         <div className="wrap">
           <div className="section-heading">
@@ -183,6 +207,36 @@ export default async function ServicePage({ params }: ServicePageProps) {
           </div>
         </div>
       </section>}
+      {service.slug === 'wendy-houses' && <section className="professional-service section">
+        <div className="wrap">
+          <div className="section-heading">
+            <div><div className="eyebrow"><span /> COMPLETED WITH CARE</div><h2>Fully professional <em>service.</em></h2></div>
+            <p>Complete support from the foundation to the finishing touches, with qualified tradespeople and work that meets established standards.</p>
+          </div>
+          <div className="professional-service-grid">
+            <article>
+              <h3>Foundations</h3>
+              <p>Permanent concrete slabs, wooden poles or simple wooden pallet bases. We will recommend the right footing for your Wendy house and property.</p>
+            </article>
+            <article>
+              <h3>Plumbing</h3>
+              <p>Our plumbers are qualified and certified, with work completed to South African standards and covered by our general guarantee. From a garden tap to complete bathroom and kitchen installations, we help the space work properly.</p>
+            </article>
+            <article>
+              <h3>Electrical</h3>
+              <p>Our electricians are fully qualified professionals who carry out certified work to South African standards, from a simple light fitting to complete house wiring and stand-alone distribution boards.</p>
+            </article>
+            <article>
+              <h3>Decorating</h3>
+              <p>Skimming walls, cornices, flooring, painting and tiling can turn your Wendy house into a comfortable home. We provide a simple, professional finish with no fuss.</p>
+            </article>
+            <article>
+              <h3>Roofing</h3>
+              <p>Roofing is completed with suitable materials and secure fixings to protect the structure from the weather. We can advise on the right roof type, covering and finishing for your Wendy house.</p>
+            </article>
+          </div>
+        </div>
+      </section>}
       {service.slug === 'plumbing' && <section className="plumbing-gallery section">
         <div className="wrap">
           <div className="section-heading">
@@ -193,6 +247,20 @@ export default async function ServicePage({ params }: ServicePageProps) {
             {plumbingGalleryImages.map((image, index) => <figure key={image}>
               <img src={`/PLUMBING/${image}`} alt={`Plumbing project example ${index + 1}`} loading="lazy" />
               <figcaption>PLUMBING / {String(index + 1).padStart(2, '0')}</figcaption>
+            </figure>)}
+          </div>
+        </div>
+      </section>}
+      {service.slug === 'vibracrete' && <section className="vibracrete-gallery section">
+        <div className="wrap">
+          <div className="section-heading">
+            <div><div className="eyebrow"><span /> VIBRACRETE</div><h2>Boundary wall <em>gallery.</em></h2></div>
+            <p>Explore Vibracrete boundary wall examples from our photo collection.</p>
+          </div>
+          <div className="vibracrete-gallery-grid">
+            {vibracreteGalleryImages.map((image, index) => <figure key={image}>
+              <img src={`/VIBRACRETE/${encodeURIComponent(image)}`} alt={`Vibracrete boundary wall example ${index + 1}`} loading="lazy" />
+              <figcaption>VIBRACRETE / {String(index + 1).padStart(2, '0')}</figcaption>
             </figure>)}
           </div>
         </div>
