@@ -1,6 +1,6 @@
 ---
 title: Flooring
 description: The perfect foundation for a space that feels like yours.
-image: https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80
+image: /flooring/WhatsApp%20Image%202026-12-09%20at%208.33.44%20AM.jpeg
 order: 6
 ---

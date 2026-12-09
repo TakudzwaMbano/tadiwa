@@ -1,6 +1,6 @@
 ---
 title: Electrical Services
 description: Essential electrical work for comfortable, functional spaces.
-image: https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80
+image: /electrical/WhatsApp%20Image%202026-12-09%20at%208.25.39%20AM.jpeg
 order: 5
 ---

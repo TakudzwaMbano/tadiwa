@@ -20,7 +20,7 @@ const sizes: SizePrice[] = [
   { size: '3 x 3', area: 9, nutec: 20700, flat: 14400, wooden: 13900 },
   { size: '3 x 4', area: 12, nutec: 23800, flat: 15850, wooden: 15000 },
   { size: '3 x 6', area: 18, nutec: 27400, flat: 19450, wooden: 17800 },
-  { size: '3 x 7', area: 21, nutec: 28350, flat: null, wooden: 21500 },
+  { size: '3 x 7', area: 21, nutec: 28350, flat: 21650, wooden: 21500 },
   { size: '3 x 9', area: 27, nutec: 32650, flat: 23450, wooden: 22450 },
   { size: '4 x 6', area: 24, nutec: 29400, flat: 25450, wooden: 25450 },
   { size: '3 x 12', area: 36, nutec: 41500, flat: 32650, wooden: 30650 },

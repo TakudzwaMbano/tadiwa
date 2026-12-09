@@ -52,6 +52,10 @@ const nutecGalleryImages = [
   'WhatsApp Image 2026-12-06 at 8.11.16 PM.jpeg',
   'WhatsApp Image 2026-12-06 at 8.11.19 PM.jpeg',
   'WhatsApp Image 2026-12-06 at 8.11.20 PM.jpeg',
+  'WhatsApp Image 2026-12-09 at 9.28.12 AM.jpeg',
+  'WhatsApp Image 2026-12-09 at 9.28.12 AM (1).jpeg',
+  'WhatsApp Image 2026-12-09 at 9.28.13 AM.jpeg',
+  'WhatsApp Image 2026-12-09 at 9.28.14 AM.jpeg',
 ]
 
 const flatNutecGalleryImages = [
@@ -90,6 +94,29 @@ const vibracreteGalleryImages = [
   'WhatsApp Image 2026-12-07 at 9.48.49 PM (1).jpeg',
   'WhatsApp Image 2026-12-07 at 9.48.49 PM.jpeg',
   'WhatsApp Image 2026-12-07 at 9.48.50 PM.jpeg',
+]
+
+const electricalGalleryImages = [
+  'WhatsApp Image 2026-12-09 at 8.25.39 AM.jpeg',
+  'WhatsApp Image 2026-12-09 at 8.25.39 AM (1).jpeg',
+]
+
+const paintingGalleryImages = [
+  'WhatsApp Image 2026-12-09 at 8.26.43 AM.jpeg',
+  'WhatsApp Image 2026-12-09 at 8.26.44 AM.jpeg',
+  'WhatsApp Image 2026-12-09 at 8.27.07 AM.jpeg',
+  'WhatsApp Image 2026-12-09 at 8.27.07 AM (1).jpeg',
+]
+
+const flooringGalleryImages = [
+  'WhatsApp Image 2026-12-09 at 8.33.44 AM.jpeg',
+  'WhatsApp Image 2026-12-09 at 8.33.44 AM (1).jpeg',
+  'WhatsApp Image 2026-12-09 at 8.33.45 AM.jpeg',
+  'WhatsApp Image 2026-12-09 at 8.33.45 AM (1).jpeg',
+  'WhatsApp Image 2026-12-09 at 8.33.45 AM (2).jpeg',
+  'WhatsApp Image 2026-12-09 at 9.21.25 AM.jpeg',
+  'WhatsApp Image 2026-12-09 at 9.21.25 AM (1).jpeg',
+  'WhatsApp Image 2026-12-09 at 9.21.26 AM.jpeg',
 ]
 
 async function getServices() {
@@ -187,7 +214,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
           </div>
           <div className="nutec-gallery-grid">
             {nutecGalleryImages.slice(1).map((image, index) => <figure key={image}>
-              <img src={`/nutec overlapping/${image}`} alt={`Nutec house example ${index + 2}`} loading="lazy" />
+              <img src={`/nutec overlapping/${encodeURIComponent(image)}`} alt={`Nutec house example ${index + 2}`} loading="lazy" />
               <figcaption>NUTEC HOUSE / {String(index + 2).padStart(2, '0')}</figcaption>
             </figure>)}
           </div>
@@ -247,6 +274,48 @@ export default async function ServicePage({ params }: ServicePageProps) {
             {plumbingGalleryImages.map((image, index) => <figure key={image}>
               <img src={`/PLUMBING/${image}`} alt={`Plumbing project example ${index + 1}`} loading="lazy" />
               <figcaption>PLUMBING / {String(index + 1).padStart(2, '0')}</figcaption>
+            </figure>)}
+          </div>
+        </div>
+      </section>}
+      {service.slug === 'electrical-services' && <section className="electrical-gallery section">
+        <div className="wrap">
+          <div className="section-heading">
+            <div><div className="eyebrow"><span /> ELECTRICAL SERVICES</div><h2>Electrical <em>gallery.</em></h2></div>
+            <p>Examples of electrical work from our project collection.</p>
+          </div>
+          <div className="electrical-gallery-grid">
+            {electricalGalleryImages.map((image, index) => <figure key={image}>
+              <img src={`/electrical/${encodeURIComponent(image)}`} alt={`Electrical project example ${index + 1}`} loading="lazy" />
+              <figcaption>ELECTRICAL / {String(index + 1).padStart(2, '0')}</figcaption>
+            </figure>)}
+          </div>
+        </div>
+      </section>}
+      {service.slug === 'painting' && <section className="painting-gallery section">
+        <div className="wrap">
+          <div className="section-heading">
+            <div><div className="eyebrow"><span /> PAINTING</div><h2>Painting <em>gallery.</em></h2></div>
+            <p>Explore painting finishes from our project collection.</p>
+          </div>
+          <div className="painting-gallery-grid">
+            {paintingGalleryImages.map((image, index) => <figure key={image}>
+              <img src={`/painting/${encodeURIComponent(image)}`} alt={`Painting project example ${index + 1}`} loading="lazy" />
+              <figcaption>PAINTING / {String(index + 1).padStart(2, '0')}</figcaption>
+            </figure>)}
+          </div>
+        </div>
+      </section>}
+      {service.slug === 'flooring' && <section className="flooring-gallery section">
+        <div className="wrap">
+          <div className="section-heading">
+            <div><div className="eyebrow"><span /> FLOORING</div><h2>Flooring <em>gallery.</em></h2></div>
+            <p>Explore flooring finishes from our project collection.</p>
+          </div>
+          <div className="flooring-gallery-grid">
+            {flooringGalleryImages.map((image, index) => <figure key={image}>
+              <img src={`/flooring/${encodeURIComponent(image)}`} alt={`Flooring project example ${index + 1}`} loading="lazy" />
+              <figcaption>FLOORING / {String(index + 1).padStart(2, '0')}</figcaption>
             </figure>)}
           </div>
         </div>
