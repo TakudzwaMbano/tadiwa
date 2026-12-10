@@ -55,6 +55,18 @@ h2{font-size:clamp(36px,4vw,60px);line-height:1.1}
 .whatsapp-float:hover{transform:scale(1.06)}
 .whatsapp-brand-icon{width:20px;height:20px;object-fit:contain;flex-shrink:0}
 .whatsapp-float .whatsapp-brand-icon{width:58px;height:58px}
+.site-compliance-footer{min-height:54px;padding:14px 24px;display:flex;align-items:center;justify-content:center;gap:22px;background:#0b3021;color:#d9e0d9;font-size:11px;letter-spacing:.04em}
+.site-compliance-footer button{border:0;background:transparent;color:var(--gold);font-size:11px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.cookie-consent{position:fixed;z-index:200;right:24px;bottom:24px;width:min(560px,calc(100vw - 32px));padding:24px;background:var(--white);box-shadow:0 12px 48px #10271d40;border:1px solid #d5ddd6;display:flex;align-items:flex-start;justify-content:space-between;gap:22px}
+.cookie-consent-copy{flex:1}
+.cookie-consent h2{font-family:var(--font-dm),sans-serif;font-size:18px;font-weight:800;letter-spacing:0;color:var(--deep)}
+.cookie-consent-copy>p{font-size:13px;line-height:1.55;color:#59645b;margin-top:8px}
+.cookie-analytics-option{display:flex;align-items:flex-start;gap:9px;margin-top:14px;font-size:12px;line-height:1.5;color:var(--charcoal)}
+.cookie-analytics-option input{margin-top:2px;accent-color:var(--green)}
+.cookie-consent-actions{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:132px}
+.cookie-consent-actions button{min-height:38px;padding:8px 11px;border:1px solid #c7d0c8;background:var(--white);color:var(--green);font-size:11px;font-weight:700}
+.cookie-consent-actions .cookie-primary{border-color:var(--green);background:var(--green);color:var(--white)}
+.cookie-save-error{color:#a12727!important;font-weight:700}
 @media(max-width:760px){
  .header{height:auto}
  .nav-wrap{height:72px}
@@ -65,6 +77,11 @@ h2{font-size:clamp(36px,4vw,60px);line-height:1.1}
  .nav{top:100%}
  .nav.open{max-height:calc(100svh - 140px)}
  .whatsapp-float{right:14px;bottom:14px}
+ .cookie-consent{right:12px;bottom:12px;left:12px;width:auto;padding:20px;flex-direction:column}
+ .cookie-consent-actions{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cookie-consent-actions button{min-height:44px}
+ .cookie-consent-actions .cookie-primary{grid-column:1/-1}
+ .site-compliance-footer{flex-direction:column;gap:7px;text-align:center;padding:13px 20px}
 }
 
 .service-detail-hero{background:var(--white)}
@@ -76,11 +93,11 @@ h2{font-size:clamp(36px,4vw,60px);line-height:1.1}
 .service-detail-image{height:480px;background:var(--cream)}
 .service-detail-image img{height:100%}
 .service-detail-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:30px}
-.nutec-gallery,.flat-nutec-gallery,.wendy-gallery,.plumbing-gallery,.electrical-gallery,.painting-gallery,.flooring-gallery{background:#e7e7dd}
-.nutec-gallery-grid,.wendy-gallery-grid,.plumbing-gallery-grid,.vibracrete-gallery-grid,.electrical-gallery-grid,.painting-gallery-grid,.flooring-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.nutec-gallery-grid figure,.wendy-gallery-grid figure,.plumbing-gallery-grid figure,.vibracrete-gallery-grid figure,.electrical-gallery-grid figure,.painting-gallery-grid figure,.flooring-gallery-grid figure{margin:0;background:var(--white)}
-.nutec-gallery-grid img,.wendy-gallery-grid img,.plumbing-gallery-grid img,.vibracrete-gallery-grid img,.electrical-gallery-grid img,.painting-gallery-grid img,.flooring-gallery-grid img{width:100%;height:250px;object-fit:cover}
-.nutec-gallery-grid figcaption,.wendy-gallery-grid figcaption,.plumbing-gallery-grid figcaption,.vibracrete-gallery-grid figcaption,.electrical-gallery-grid figcaption,.painting-gallery-grid figcaption,.flooring-gallery-grid figcaption{padding:12px 15px;font-size:9px;font-weight:800;letter-spacing:.14em;color:#758177}
+.nutec-gallery,.flat-nutec-gallery,.wendy-gallery,.plumbing-gallery,.electrical-gallery,.painting-gallery,.flooring-gallery,.paving-gallery{background:#e7e7dd}
+.nutec-gallery-grid,.wendy-gallery-grid,.plumbing-gallery-grid,.vibracrete-gallery-grid,.electrical-gallery-grid,.painting-gallery-grid,.flooring-gallery-grid,.paving-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.nutec-gallery-grid figure,.wendy-gallery-grid figure,.plumbing-gallery-grid figure,.vibracrete-gallery-grid figure,.electrical-gallery-grid figure,.painting-gallery-grid figure,.flooring-gallery-grid figure,.paving-gallery-grid figure{margin:0;background:var(--white)}
+.nutec-gallery-grid img,.wendy-gallery-grid img,.plumbing-gallery-grid img,.vibracrete-gallery-grid img,.electrical-gallery-grid img,.painting-gallery-grid img,.flooring-gallery-grid img,.paving-gallery-grid img{width:100%;height:250px;object-fit:cover}
+.nutec-gallery-grid figcaption,.wendy-gallery-grid figcaption,.plumbing-gallery-grid figcaption,.vibracrete-gallery-grid figcaption,.electrical-gallery-grid figcaption,.painting-gallery-grid figcaption,.flooring-gallery-grid figcaption,.paving-gallery-grid figcaption{padding:12px 15px;font-size:9px;font-weight:800;letter-spacing:.14em;color:#758177}
 .electrical-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .service-detail-info{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:start}
 .service-detail-info h2{margin-top:24px}
@@ -101,13 +118,13 @@ h2{font-size:clamp(36px,4vw,60px);line-height:1.1}
  .service-detail-grid{margin-top:25px}
  .service-detail-image{height:330px}
  .service-detail-copy .service-detail-lead{font-size:17px}
- .nutec-gallery-grid,.wendy-gallery-grid,.plumbing-gallery-grid,.vibracrete-gallery-grid,.electrical-gallery-grid,.painting-gallery-grid,.flooring-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
- .nutec-gallery-grid img,.wendy-gallery-grid img,.plumbing-gallery-grid img,.vibracrete-gallery-grid img,.electrical-gallery-grid img,.painting-gallery-grid img,.flooring-gallery-grid img{height:180px}
+ .nutec-gallery-grid,.wendy-gallery-grid,.plumbing-gallery-grid,.vibracrete-gallery-grid,.electrical-gallery-grid,.painting-gallery-grid,.flooring-gallery-grid,.paving-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .nutec-gallery-grid img,.wendy-gallery-grid img,.plumbing-gallery-grid img,.vibracrete-gallery-grid img,.electrical-gallery-grid img,.painting-gallery-grid img,.flooring-gallery-grid img,.paving-gallery-grid img{height:180px}
  .service-related-grid{grid-template-columns:1fr}
  .service-related-card{min-height:180px}
  .service-footer-row{align-items:flex-start;flex-direction:column;gap:12px}
 }
-@media(max-width:400px){.nutec-gallery-grid,.wendy-gallery-grid,.plumbing-gallery-grid,.vibracrete-gallery-grid,.electrical-gallery-grid,.painting-gallery-grid,.flooring-gallery-grid{grid-template-columns:1fr}.nutec-gallery-grid img,.wendy-gallery-grid img,.plumbing-gallery-grid img,.vibracrete-gallery-grid img,.electrical-gallery-grid img,.painting-gallery-grid img,.flooring-gallery-grid img{height:240px}}
+@media(max-width:400px){.nutec-gallery-grid,.wendy-gallery-grid,.plumbing-gallery-grid,.vibracrete-gallery-grid,.electrical-gallery-grid,.painting-gallery-grid,.flooring-gallery-grid,.paving-gallery-grid{grid-template-columns:1fr}.nutec-gallery-grid img,.wendy-gallery-grid img,.plumbing-gallery-grid img,.vibracrete-gallery-grid img,.electrical-gallery-grid img,.painting-gallery-grid img,.flooring-gallery-grid img,.paving-gallery-grid img{height:240px}}
 
 .price-guide-hero{background:var(--deep);color:var(--cream)}
 .price-guide-hero h1{max-width:780px;margin-top:24px;color:var(--cream);font-size:clamp(42px,6vw,76px);line-height:1.08}

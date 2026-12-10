@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { DM_Sans, Playfair_Display } from 'next/font/google'
 import { Preloader } from '@/components/preloader'
+import { SiteCompliance } from '@/components/site-compliance'
 import './globals.css'
 
 const sans = DM_Sans({ subsets: ['latin'], variable: '--font-dm' })
@@ -13,6 +14,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body className="font-sans antialiased">
         <Preloader />
         {children}
+        <SiteCompliance />
       </body>
     </html>
   )

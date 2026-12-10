@@ -119,6 +119,13 @@ const flooringGalleryImages = [
   'WhatsApp Image 2026-12-09 at 9.21.26 AM.jpeg',
 ]
 
+const pavingGalleryImages = [
+  '20 Diamond Cut Driveway Ideas for a Polished___.jpeg',
+  'download (58).jpeg',
+  'Part of Civil Engineering_.jpeg',
+  'Stone.jpeg',
+]
+
 async function getServices() {
   return (await cms.getEntries('services')).sort((a, b) => a.data.order - b.data.order)
 }
@@ -316,6 +323,20 @@ export default async function ServicePage({ params }: ServicePageProps) {
             {flooringGalleryImages.map((image, index) => <figure key={image}>
               <img src={`/flooring/${encodeURIComponent(image)}`} alt={`Flooring project example ${index + 1}`} loading="lazy" />
               <figcaption>FLOORING / {String(index + 1).padStart(2, '0')}</figcaption>
+            </figure>)}
+          </div>
+        </div>
+      </section>}
+      {service.slug === 'paving' && <section className="paving-gallery section">
+        <div className="wrap">
+          <div className="section-heading">
+            <div><div className="eyebrow"><span /> PAVING</div><h2>Paving <em>gallery.</em></h2></div>
+            <p>Explore driveway and compound paving examples from our photo collection.</p>
+          </div>
+          <div className="paving-gallery-grid">
+            {pavingGalleryImages.map((image, index) => <figure key={image}>
+              <img src={`/paving/${encodeURIComponent(image)}`} alt={`Paving project example ${index + 1}`} loading="lazy" />
+              <figcaption>PAVING / {String(index + 1).padStart(2, '0')}</figcaption>
             </figure>)}
           </div>
         </div>
