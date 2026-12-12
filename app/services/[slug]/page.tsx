@@ -147,8 +147,16 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   const service = await getService(slug)
   if (!service) return { title: 'Service not found | Nest Structures' }
   return {
-    title: `${service.data.title} | Nest Structures`,
+    title: service.data.title,
     description: service.data.description,
+    alternates: { canonical: `/services/${slug}` },
+    openGraph: {
+      type: 'website',
+      title: `${service.data.title} | Nest Structures`,
+      description: service.data.description,
+      url: `/services/${slug}`,
+      images: [{ url: service.data.image, alt: `${service.data.title} service by Nest Structures` }],
+    },
   }
 }
 
@@ -163,7 +171,19 @@ export default async function ServicePage({ params }: ServicePageProps) {
 
   return <>
     <Header />
-    <main>
+    <main id="main-content">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://neststructures.co.za'}/` },
+            { '@type': 'ListItem', position: 2, name: 'Services', item: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://neststructures.co.za'}/#services` },
+            { '@type': 'ListItem', position: 3, name: service.data.title, item: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://neststructures.co.za'}/services/${service.slug}` },
+          ],
+        }) }}
+      />
       <section className="service-detail-hero section">
         <div className="wrap">
           <a className="service-back-link" href="/#services"><ArrowLeft size={15} /> All services</a>

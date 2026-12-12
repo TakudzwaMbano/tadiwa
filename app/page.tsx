@@ -2,6 +2,13 @@ import { ArrowDown, ArrowRight, Check, Compass, Hammer, HeartHandshake, ShieldCh
 import { cms } from '@/lib/cms'
 import { Header } from '@/components/header'
 import { GalleryPreview, PlanPreview, QuoteForm } from '@/components/interactive'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Nutec Homes, Wendy Houses & Construction',
+  description: 'Explore Nutec homes, Wendy houses, paving, plumbing, electrical, flooring and painting services from Nest Structures.',
+  alternates: { canonical: '/' },
+}
 
 const values = [
   { icon: Hammer, title: 'We are experts', text: 'We have many years of experience building timber-framed structures. Our builders, carpenters, plumbers and electricians deliver quality Wendy houses that are strong, long lasting and compliant with local building requirements.' },
@@ -19,20 +26,20 @@ export default async function Page() {
   const projects = (await cms.getEntries('projects')).sort((a, b) => a.data.order - b.data.order)
   return <>
     <Header />
-    <main>
-      <section className="hero" id="home">
+    <main id="main-content">
+      <section className="hero" id="home" aria-labelledby="home-title">
         <div className="hero-image" aria-hidden="true" />
         <div className="hero-shade" />
         <div className="hero-content wrap">
           <div className="eyebrow light"><span /> THOUGHTFULLY BUILT. MADE TO LAST.</div>
-          <h1>Building spaces.<br /><em>Creating possibilities.</em></h1>
+          <h1 id="home-title">Building spaces.<br /><em>Creating possibilities.</em></h1>
           <p>From modern Nutec homes to durable outdoor structures, we bring your vision to life with craftsmanship you can trust.</p>
           <div className="hero-actions"><a className="button gold" href="#services">Explore our services <ArrowRight size={16} /></a><a className="text-link light-link" href="#contact">Request a quote <ArrowRight size={16} /></a></div>
         </div>
         <div className="hero-bottom wrap"><span>BUILT TO LAST. BUILT TO GROW.</span><a href="#about">SCROLL TO DISCOVER <ArrowDown size={15} /></a><span>01 / 04</span></div>
       </section>
       <section className="intro section wrap" id="about">
-        <div className="intro-image"><img src="/about-house.png" alt="Illustrative photograph of a contemporary clad home and timber deck" /><div className="image-caption"><Compass size={22} /><span>SPACES WITH<br /><strong>PURPOSE</strong></span></div></div>
+        <div className="intro-image"><img src="/about-house.webp" alt="Illustrative photograph of a contemporary clad home and timber deck" /><div className="image-caption"><Compass size={22} /><span>SPACES WITH<br /><strong>PURPOSE</strong></span></div></div>
         <div className="intro-copy"><div className="eyebrow"><span /> WELCOME TO NEST STRUCTURES</div><h2>Built with purpose.<br /><em>Designed for living.</em></h2><p>Good spaces do more than stand the test of time. They make room for life to happen.</p><p>At Nest Structures, we believe every build begins with a possibility. From practical building solutions to the finishing details, we create considered spaces that feel right for the way you live.</p><a className="outline-button" href="#why-us">Discover our story <ArrowRight size={16} /></a></div>
       </section>
       <section className="services section" id="services"><div className="wrap"><div className="section-heading"><div><div className="eyebrow"><span /> WHAT WE DO</div><h2>Solutions that build<br /><em>around you.</em></h2></div><p>From foundations to finishing touches, explore construction and property improvement services designed around your needs.</p></div><div className="service-grid">{services.map(({ slug, data }) => <article className="service-card" id={`service-${slug}`} key={slug}><div className="service-image"><a href={`/services/${slug}`} aria-label={`View ${data.title} service details`}><img src={data.image} alt="" loading="lazy" /></a></div><div className="service-title"><div><span className="service-number">{String(data.order).padStart(2, '0')} / SERVICE</span><h3><a href={`/services/${slug}`}>{data.title}</a></h3></div><a aria-label={`View ${data.title} service details`} href={`/services/${slug}`}><ArrowRight size={19} /></a></div><p>{data.description}</p><a className="small-link" href="#contact">ENQUIRE ABOUT THIS SERVICE <ArrowRight size={14} /></a></article>)}</div></div></section>

@@ -3,8 +3,9 @@ import { ArrowRight } from 'lucide-react'
 import { Header } from '@/components/header'
 
 export const metadata: Metadata = {
-  title: 'Wendy House Price Guide | Nest Structures',
+  title: 'Wendy House Price Guide',
   description: 'Compare starting prices for Nutec overlapping, flat board and Wooden Wendy houses by size.',
+  alternates: { canonical: '/wendy-house-price-guide' },
 }
 
 type SizePrice = {
@@ -39,7 +40,7 @@ const customQuoteUrl = `https://wa.me/27842785134?text=${encodeURIComponent('Hel
 export default function WendyHousePriceGuidePage() {
   return <>
     <Header />
-    <main>
+    <main id="main-content">
       <section className="price-guide-hero section">
         <div className="wrap">
           <div className="eyebrow light"><span /> WENDY HOUSES / PRICE GUIDE</div>

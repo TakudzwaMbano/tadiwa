@@ -9,7 +9,7 @@ export function Preloader() {
   useEffect(() => {
     let exitTimer: ReturnType<typeof setTimeout>
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    const visibleDuration = reducedMotion ? 300 : 1800
+    const visibleDuration = reducedMotion ? 180 : 650
     const hide = () => {
       setLeaving(true)
       exitTimer = setTimeout(() => setVisible(false), reducedMotion ? 100 : 650)

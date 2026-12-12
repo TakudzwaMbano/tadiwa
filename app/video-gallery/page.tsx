@@ -3,14 +3,15 @@ import { ArrowRight, Clapperboard } from 'lucide-react'
 import { Header } from '@/components/header'
 
 export const metadata: Metadata = {
-  title: 'Video Gallery Coming Soon | Nest Structures',
+  title: 'Video Gallery Coming Soon',
   description: 'Our technical team is working on the Nest Structures video gallery. Check back soon for updates.',
+  alternates: { canonical: '/video-gallery' },
 }
 
 export default function VideoGalleryPage() {
   return <>
     <Header />
-    <main>
+    <main id="main-content">
       <section className="video-coming-soon section">
         <div className="wrap">
           <div className="eyebrow"><span /> NEST STRUCTURES / VIDEO GALLERY</div>
